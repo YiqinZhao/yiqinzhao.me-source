@@ -10,6 +10,7 @@ title: News
 ---
 ::
 
+- 📢 **Dec 10, 2026** I will serve as reviewer for ICML 2027.
 - 📢 **Aug 31, 2026** One paper accepted at ImmerCom 2026, congrats to the student lead, Zhanhong Huang.
 - 📢 **Apr 20, 2026** I will serve as TPC for ImmerCom 2026.
 - 📢 **Apr 12, 2026** I will serve as TPC for ISWC 2026.
