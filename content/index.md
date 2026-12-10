@@ -32,6 +32,36 @@ In the past, I also had the fortunate to work with many awesome industry researc
 
 ::PublicationRow
 ---
+title: "OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems"
+thumbnail: openhipe.png
+type: preprint
+authors:
+    - Harsh Chhajed
+    - Michael Eaton
+    - Ashkan Ganj
+    - Zhanhong Huang
+    - Chenxi Ji
+    - Yige Lu
+    - Christian Palladino
+    - Piyush Satish Patankar
+    - Harsh Shah
+    - Tamanna Taneja
+    - Ruolin Ye
+    - Xilin Zhu
+    - Lirong Xiang
+    - Tian Guo
+    - Yiqin Zhao
+venue:
+    acronym: arXiv
+    year: 2026
+    name: "arXiv preprint arXiv:2612.12063"
+artifactLinks:
+    arXiv: https://arxiv.org/abs/2612.12063
+---
+::
+
+::PublicationRow
+---
 title: "AR as an Evaluation Playground: Bridging Metrics and Visual Perception of Computer Vision Models"
 thumbnail: arcade.png
 type: demo
