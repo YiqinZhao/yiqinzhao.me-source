@@ -32,6 +32,24 @@ In the past, I also had the fortunate to work with many awesome industry researc
 
 ::PublicationRow
 ---
+title: "RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality"
+thumbnail: rivetar.png
+type: preprint
+authors:
+    - Zhanhong Huang
+    - Yiqin Zhao
+    - Tian Guo
+venue:
+    acronym: arXiv
+    year: 2026
+    name: "arXiv preprint arXiv:2612.17794"
+artifactLinks:
+    arXiv: https://arxiv.org/abs/2612.17794
+---
+::
+
+::PublicationRow
+---
 title: "OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems"
 thumbnail: openhipe.png
 type: preprint
